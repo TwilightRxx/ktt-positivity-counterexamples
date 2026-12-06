@@ -1,0 +1,28 @@
+Counterexamples and prescribed coefficients in stretched Littlewood–Richardson polynomials
+Yi Xin
+Preprint (159 pages).
+
+Reading the paper
+The PDF gives the statements and proofs of Theorems 1–5. Appendices A and B give further results and their hypotheses. The two archives provide optional calculations and source data.
+The introduction places the conjecture in the context of Ehrhart positivity. Theorem 1 and Sections 1.1–1.3 establish the counterexamples. Section 1.4 gives further exact checks, and Section 1.5 traces the search from the first negative quadratic coefficient to the four-box examples and explains how these examples enter the later proofs.
+Section 1.1 gives the partitions and proves that the count at stretch one is positive.
+Section 1.3 gives the exact negative linear coefficients of examples A and B.
+For a separate eight-row example disproving the type-A standard numerator hypothesis PH3, read Appendix A.2.
+Section 2 treats prescribed coefficients and positive tails, Section 3 locates the degrees with negative coefficients, and Section 4 varies line bundles on one smooth variety.
+
+In §B.4.5 the uniform estimate is proved before the head projection. The general odd-prime-power construction in §B.7.2 uses the fixed bottom-eight result of §B.4.2.
+
+Checking example A
+Extract case-A-check.zip into its own directory (to avoid replacing the outer READ-ME.txt). From the extracted directory, run:
+python scripts/tableau.py inputs/A.json
+Python 3.12 and its standard library suffice for this check. The separate archive packages the tableau route also supplied in the full source archive; the duplicate scripts are not a second algorithm.
+The reduced fraction it prints lies strictly between −33 and −32.
+
+Other calculations and source data
+Open README.md in source-and-computations.zip for a guide from the proofs to the source data, the original partitions, and alternative ways to check the stated results. The guide distinguishes calculations from the stated inputs from checks on stored data.
+The Python Weyl program scripts/weyl.py and the high-prime sample checker use Python-FLINT; install the version in requirements.txt before running either. The separate high-prime Weyl sample producer uses C++17.
+The full README gives the single-threaded PARI/GP commands, the Normaliz integration requirements, and the TeX and font information for compiling the paper.
+For the 96-row strip, the full README gives separate commands for checking stored data, recomputing values at selected positive integer stretches, and regenerating the sign chart from the determinant.
+SHA256SUMS.txt lists the hashes of the four other downloads, and the complete archive contains a second list for its contents.
+The original paper, notes, figures and data collections use CC BY 4.0, and original verification programs use the MIT License.
+The author designed, directed, and operated an AI system to assist with the mathematical research. This assistance included proof development, computations, and writing.

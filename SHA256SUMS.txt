@@ -1,0 +1,4 @@
+c8659f2e9af623583e90c9c1ceff55e85668eefdab7edcafae44fca6c0b7a4b5  Counterexamples and prescribed coefficients in stretched Littlewood–Richardson polynomials - Yi Xin.pdf
+3b743f16b14b035e2ed63a89c358ee699ceb167465a57c947fee81feecb2ef83  READ-ME.txt
+0f86fa821b08e319abc744d7902ab986add9d014c977f8f86a6a4cb7949cb795  case-A-check.zip
+5ef4e6c2d40c54fcd0a66e4cb1fdfa05f816ca8c3d129a90bd3018244fd0fce4  source-and-computations.zip
