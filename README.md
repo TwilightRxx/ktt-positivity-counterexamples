@@ -13,4 +13,4 @@ Questions, corrections, and inquiries about collaboration are welcome. Please co
 
 Preprint: https://doi.org/10.5281/zenodo.25150701
 
-Update (v2). Replaced the former description with a more detailed one. Added a Lean formalization of Theorem 1 (Examples A and B). The manuscript and version number remain unchanged. About a possible v3, it may follow with further formalizations of the remaining theorems and revisions to the manuscript.
+Update (v2). Replaced the former description with a more detailed one. Added a Lean formalization of Theorem 1 (Counterexamples A and B). The manuscript and original verification files remain unchanged. About a possible v3, it may include further formalizations of the remaining theorems and revisions to the manuscript.
